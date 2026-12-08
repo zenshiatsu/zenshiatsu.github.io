@@ -43,7 +43,18 @@
 
         <section class="welcome" id="home">
             <article class="message">
-
+                <style>
+                    #zenshiatsu_logo {
+                        display: inline-block;
+                        width: 200px; /* tetszőleges méretre állítható */
+                        height: auto;
+                        cursor: pointer;
+                        transition: filter 0.3s ease;
+                    }
+                    #zenshiatsu_logo:hover {
+                        filter: invert(1);
+                    }
+                </style>
                 <img id="zenshiatsu_logo" src="./ui/zenshiatsu-logo-animated.svg" alt="ZenShiatsu logó" />
 
                 <h1 id="logo" class="">ZenShiatsu</h1>
