@@ -1,6 +1,7 @@
 html {
     box-sizing: border-box;
     overflow-y: scroll;
+    scroll-behavior: smooth;
     font-size: 100%;
 }
 
@@ -14,21 +15,18 @@ body, main, section, article {
     border: 0;
 }
 
-
 /*  */
-
-
 
 body {
     width: 100vw;
-    height: 100vh;
+    min-height: 100vh;
     display: block;
     border-left: 2vw solid white;
     border-right: 2vw solid white;
 }
 
 main {
-    height: 100vh;
+    min-height: 100vh;
     width: 96vw;
 }
 
@@ -66,12 +64,8 @@ section {
 #about, #prices {
   background-color: white;
   /* background-color: rgb(25, 158, 118); */
-  
+
 }
-
-
-
-
 
 article {
     width: 96vw;
@@ -92,9 +86,6 @@ article {
   padding: 0 0 2vh 0;
 }
 
-
-
-
 /* welcome page */
 .message {
   padding: 8vh 0 0 10vw;
@@ -110,20 +101,10 @@ article {
 }
 */
 
-
-
-
 .contact {
   font-size: 0.6em;
   margin: 2vh 0 0 0;
 }
-
-
-
-
-
-
-
 
 .contact svg {
   height: 3rem;
@@ -157,20 +138,12 @@ article {
   white-space: nowrap;
 }
 
-
-
-
-
 /* RESPONSIVE IMAGES */
 img {
     width: 100%;
     max-width: 600px;
     height: auto;
 }
-
-
-
-
 
 /* flex content */
 /*
@@ -194,7 +167,7 @@ article.content {
     width: 96vw;
     /* padding: 3vw 6vh 3vw 6vh; */
 }
-  
+
   /* better whitespace near */
   .holder::before,
   .holder::after,
@@ -202,7 +175,7 @@ article.content {
   .holder-reverse::after {
       content: "";
   }
-  
+
   /* welcome part */
   .holder {
       flex-direction: row;
@@ -227,9 +200,6 @@ article.content {
       /* margin: 2vh 3vw 2vh 3vw; */
   }
 
-
-
-
 /* tipo */
 
 body {
@@ -249,7 +219,6 @@ body {
     font-size: 36px;
   }
 }
-
 
 .text p {
   font-size: 18px;
@@ -283,8 +252,6 @@ header {
   width: 100%;
   /* background-color: aqua; */
 }
-
-
 
 footer {
   clear: both;
@@ -327,14 +294,7 @@ footer a {
   margin: 0 2rem 0 2rem;
 }
 
-
-
-
-
-
-
 /* [1] The container */
-
 
 /* [2] Transition property for smooth transformation of images */
 .picture img {
@@ -359,7 +319,7 @@ img {
 }
 
 img.n {
-  
+
   height: 40vh;
   width: auto;
   box-shadow: none;
@@ -369,8 +329,6 @@ img.n:hover {
   box-shadow: none;
   filter: none;
 }
-
-
 
 img.logos {
   box-shadow: none;
@@ -385,9 +343,6 @@ img.logos {
   font-size: calc(16px + 1vw);
 }
 
-
-
-
 .campaign {
   padding: 2rem 0 2rem 0;
 }
@@ -401,26 +356,6 @@ img.logos {
   padding: 2.6rem 0 0 0;
 }
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 strong {
   padding: .5rem;
   font-size: 1.7rem;
@@ -431,9 +366,6 @@ strong {
   background: white url('../pl.svg') no-repeat right;
 }
 
-
-
-
 .icon {
   width: 6vh;
   height: 6vh;
@@ -443,4 +375,271 @@ strong {
 }
 
 
+/* Extracted from index.html */
+.circle {
+                            position: absolute;
+                            width: 60px;
+                            height: 60px;
+                            top: -18px;
+                            left: -14px;
+                            background: white;
+                            border-radius: 50%;
+                        }
+
+.background {
+                background-image: url('../../content/cover/DSC04142_.jpg');
+                background-size: cover;
+                object-fit: cover;
+                padding: 0 0 0 0;
+            }
+            
+            .background img {
+                width: 100%;
+                max-width: 3000px;
+                height: 100%;
+                object-fit: cover;
+                background-color: none;
+                /* object-position: top left; */
+            }
+            
+            .pulse {
+                animation: pulse 12s infinite;
+            }
+            
+            @keyframes pulse {
+                  0% { opacity: 0 }
+                 30% { opacity: 0.1 }
+                 50% { opacity: 0.35 }
+                 70% { opacity: 0.1 }
+                100% { opacity: 0 }
+            }
+            
+            .welcome {
+                background-color: transparent;
+            }
+            /* #zenshiatsu_logo, .n {
+  opacity: 0.8;
+} */
+            
+            .n {
+                opacity: 0.9;
+            }
+
+body {
+        overflow-x: hidden;
+    }
+
+.slider img {
+  max-width: 500px;
+}
+
+#menu li.campaign-link {
+  font-size: calc(16px + 0.5vw);
+  padding: 2.6rem 0 0 0;
+}
+
+
+
+
+    .slider {
+        min-width: 100%;   
+        background-color: #e2e2e2;
+        display: flex;
+        flex: 1;
+        gap; 1rem;
+        overflow-x: hidden;
+        align-items: center;
+        align-content: stretch;
+        padding: 2rem;
+    }
+
+    .slider__item {
+        width: 100%;
+        min-width: 100%;
+
+        background-color: #e2e2e2;
+        
+        display: flex;
+        flex: 1 1 1;
+        align-items: center;
+        align-self: center;
+        flex-basis: fit-content;
+        justify-content: space-evenly;
+
+        animation: slide 14s ease-in-out;
+        animation-iteration-count: infinite;
+        padding: 3rem;
+    }
+    .slider__item p {
+        margin: 0;
+        font-size: 18px;
+        max-width: 45ch;
+        align-self: center;
+    }
+
+    .slider__item:nth-child(1) {
+    
+    }
+    .slider__item:nth-child(2) {
+        
+    }
+
+    .slider__item p {
+        width: 30%;
+    }
+    .slider__item img {
+        box-shadow: rgba(100, 100, 111, 0.1) 0px 7px 29px 0px;
+        align-self: flex-start;
+    }
+
+    @keyframes slide {
+          0% { margin-left: 0 }
+         45% { margin-left: 0 }
+         50% { margin-left: -50% }
+         95% { margin-left: -50% }  
+        100% { margin-left: 0 }
+    }
+
+
+
+@media screen and (max-width:1400px){
+    .slider__item p {
+        font-size: 18px;
+        width: 60%;
+    }
+}
+
+@media screen and (max-width:1100px){
+
+    .slider {
+
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+        gap; 1rem;
+        overflow: visible;
+
+    }
+    .slider__item {
+        display: flex;
+        flex-direction: column;
+        animation:none;
+        padding: 2rem 0 2rem 0;
+    }
+
+    .slider__item p {
+        padding: 2rem 0 0 0;
+        font-size: 16px;
+        width: 90%;
+
+    }
+
+    .slider__item:nth-child(2) {
+        display: flex;
+	    flex-direction: column-reverse;
+    }
+}
+
+.holder {
+                    margin: 0 0 1rem 0;
+                    background-color: white;
+                }
+                .campaign {
+                    background-color: rgb(226, 226, 226);
+                }
+                .szervora {
+                    width: 430px;
+                }
+
+.rotate {
+                position: relative;
+                left: 10px;
+                top: -10px;
+                color: gray;
+                font-size: 3rem;
+                margin: -200px 0 0 0;
+                /* Legacy vendor prefixes that you probably don't need... */
+            }
+            
+            .column {
+                display: flex;
+                flex-direction: row;
+                flex-wrap: wrap;
+                justify-content: center;
+                align-items: stretch;
+                align-content: stretch;
+                padding: 6vh 0 2vh 0;
+                background-color: white;
+            }
+            
+            .col {
+                background: none;
+                box-shadow: none;
+                width: 45%;
+                min-width: 300px;
+                margin: 10px;
+                padding: 0 6vw 6vh 2vw;
+            }
+            
+            .ptitle {
+                min-height: min-content;
+                max-height: min-content;
+            }
+
+.card {
+  width: 25vw;
+  min-width: 300px;
+  padding: 2rem;
+  box-shadow: rgba(102, 102, 108, 0.1) 0px 7px 29px 0px;
+  background: white url('../pl2.svg') no-repeat right;
+  border-radius: 12px;
+  transition: all .5s;
+}
+
+.card:hover {
+  box-shadow: rgba(102, 102, 108, 0.3) 0px 7px 29px 0px;
+  background: white url('../pl2.svg') no-repeat right;
+}
+
+
+.tickets {
+  padding-bottom: 6rem;
+}
+
+.tickets .card {
+  box-shadow: rgba(102, 102, 108, 0) 0px 7px 29px 0px;
+  background: none;
+}
+
+.card h4 {
+  padding: .5rem;
+  margin: 0;
+  font-size: 1.65rem;
+}
+
+.card p {
+  padding: 0 .5rem;
+  margin: 0;
+  font-size: 1rem;
+}
+
+.card .price {
+  font-size: 1.4rem;
+  font-weight: 700;
+
+}
+
+._text {
+    /* width: 90%;0 */
+    width: 75vw;
+    min-width: 300px;
+}
+
+.morespace {
+    margin: 0 0 3rem 0;
+}
+
+.morespace2 {
+    margin: 3rem 0 0 0;
+}
 

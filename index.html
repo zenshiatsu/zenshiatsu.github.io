@@ -8,7 +8,7 @@
     <title>ZenShiatsu.me</title>
     <link rel="stylesheet" href="ui/css/hamburger_02.css" />
     <link rel="stylesheet" href="ui/css/main.css" />
-    
+
     <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
     <meta http-equiv="Pragma" content="no-cache" />
     <meta http-equiv="Expires" content="0" />
@@ -20,17 +20,7 @@
             <nav role="navigation">
                 <div id="menuToggle">
                     <input id="closeIcon" type="checkbox" />
-                    <style>
-                        .circle {
-                            position: absolute;
-                            width: 60px;
-                            height: 60px;
-                            top: -18px;
-                            left: -14px;
-                            background: white;
-                            border-radius: 50%;
-                        }
-                    </style>
+
                     <div class="circle"></div>
                     <span></span>
                     <span></span>
@@ -50,53 +40,10 @@
         </header>
 
 
-        <style>
-            .background {
-                background-image: url('./content/cover/DSC04142_.jpg');
-                background-size: cover;
-                object-fit: cover;
-                padding: 0 0 0 0;
-            }
-            
-            .background img {
-                width: 100%;
-                max-width: 3000px;
-                height: 100%;
-                object-fit: cover;
-                background-color: none;
-                /* object-position: top left; */
-            }
-            
-            .pulse {
-                animation: pulse 12s infinite;
-            }
-            
-            @keyframes pulse {
-                  0% { opacity: 0 }
-                 30% { opacity: 0.1 }
-                 50% { opacity: 0.35 }
-                 70% { opacity: 0.1 }
-                100% { opacity: 0 }
-            }
-            
-            .welcome {
-                background-color: transparent;
-            }
-            /* #zenshiatsu_logo, .n {
-  opacity: 0.8;
-} */
-            
-            .n {
-                opacity: 0.9;
-            }
-        </style>
         <section class="background">
             <!-- <div id="circle"></div> -->
             <img class="cover pulse" src="./content/cover/DSC04144_.jpg" alt="" />
         </section>
-
-
-
 
         <section class="welcome" id="home">
             <article class="message">
@@ -123,7 +70,6 @@
             <path class="cls-1" d="M88.24,92.42c20.66.74,32.62,3.61,44.24,6.39a199.61,199.61,0,0,0,32.06,5.63A81.65,81.65,0,0,0,166.86,85c0-1.59-.05-3.17-.14-4.73-21.56.63-33.76,3.55-45.61,6.4A200.57,200.57,0,0,1,88.24,92.42Z"/>
         </svg>
 
-
                 <h1 id="logo" class="">ZenShiatsu</h1>
 
                 <div class="slogan">
@@ -149,16 +95,12 @@
           <a href="#" target="_blank">messenger</a>
         </div> -->
 
-
-
                         <div class="note">
                         </div>
                     </div>
                 </div>
             </article>
         </section>
-
-
 
         <!-- SECTION -->
         <section id="shiatsu">
@@ -180,8 +122,6 @@
         </section>
         <!-- / SECTION -->
 
-
-
         <!-- SECTION -->
         <section>
 
@@ -199,8 +139,6 @@
         </section>
         <!-- / SECTION -->
 
-
-
         <!-- SECTION -->
         <section>
 
@@ -217,8 +155,6 @@
 
         </section>
         <!-- / SECTION -->
-
-
 
         <!-- SECTION -->
         <section id="about">
@@ -239,135 +175,15 @@
         </section>
         <!-- / SECTION -->
 
-
-
-
 <!-- newcampaign -->
-<style>
-    body {
-        overflow-x: hidden;
-    }
 
-.slider img {
-  max-width: 500px;
-}
-
-#menu li.campaign-link {
-  font-size: calc(16px + 0.5vw);
-  padding: 2.6rem 0 0 0;
-}
-
-
-
-
-    .slider {
-        min-width: 100%;   
-        background-color: #e2e2e2;
-        display: flex;
-        flex: 1;
-        gap; 1rem;
-        overflow-x: hidden;
-        align-items: center;
-        align-content: stretch;
-        padding: 2rem;
-    }
-
-    .slider__item {
-        width: 100%;
-        min-width: 100%;
-
-        background-color: #e2e2e2;
-        
-        display: flex;
-        flex: 1 1 1;
-        align-items: center;
-        align-self: center;
-        flex-basis: fit-content;
-        justify-content: space-evenly;
-
-        animation: slide 14s ease-in-out;
-        animation-iteration-count: infinite;
-        padding: 3rem;
-    }
-    .slider__item p {
-        margin: 0;
-        font-size: 18px;
-        max-width: 45ch;
-        align-self: center;
-    }
-
-    .slider__item:nth-child(1) {
-    
-    }
-    .slider__item:nth-child(2) {
-        
-    }
-
-    .slider__item p {
-        width: 30%;
-    }
-    .slider__item img {
-        box-shadow: rgba(100, 100, 111, 0.1) 0px 7px 29px 0px;
-        align-self: flex-start;
-    }
-
-    @keyframes slide {
-          0% { margin-left: 0 }
-         45% { margin-left: 0 }
-         50% { margin-left: -50% }
-         95% { margin-left: -50% }  
-        100% { margin-left: 0 }
-    }
-
-
-
-@media screen and (max-width:1400px){
-    .slider__item p {
-        font-size: 18px;
-        width: 60%;
-    }
-}
-
-@media screen and (max-width:1100px){
-
-    .slider {
-
-        display: flex;
-        flex-direction: column;
-        flex: 1;
-        gap; 1rem;
-        overflow: visible;
-
-    }
-    .slider__item {
-        display: flex;
-        flex-direction: column;
-        animation:none;
-        padding: 2rem 0 2rem 0;
-    }
-
-    .slider__item p {
-        padding: 2rem 0 0 0;
-        font-size: 16px;
-        width: 90%;
-
-    }
-
-    .slider__item:nth-child(2) {
-        display: flex;
-	    flex-direction: column-reverse;
-    }
-}
-
-
-</style>
 <section class="slider">
 
     <div class="slider__item" id="slider1">
         <div class="picture">
             <img src="../content/a_szervora_a_hagyomanyos_kinai_orvoslasban_b1.webp" alt="" />
         </div>
-        
+
         <p>Szeretettel ajánlom egy fordításomat a Hagyományos Kínai Orvoslás egy érdekes területe, a szervóra iránt érdeklődőknek. A szervóra a Hagyományos Kínai Orvoslásban című könyvben, Lothar Ursinus, a HKO elismert szakértője bevezet minket testünk óraművének működésébe, és megmutatja, hogyan őrizhetjük meg és nyerhetjük vissza testünk természetes ritmusát.
             <br><br>
         A szervóra ismeretének segítségével betekintést nyerhetünk pillanatnyi fizikai és energetikai állapotunkba. Például ha éjszaka mindig egy bizonyos időpontban ébredünk, érdemes utánanéznünk, hogy melyik szervhez kötődik az adott időszak, hiszen ezáltal felismerhetjük, hogy testünk melyik része igényel egy kicsit több odafigyelést, támogatást. A könyvből megtudhatjuk, mi történik a testben az egyes szervek aktív idejében, és hogy mit tehetünk a szervek támogatásáért gyógynövények, ételek, viselkedésünk megváltoztatása és egyszerű mindennapi praktikák segítségével. Ezzel hozzájárulhatunk egészségünk megőrzéséhez, illetve a betegségekből való gyorsabb felépüléshez.</p>
@@ -387,29 +203,10 @@
 </section>
 <!-- / newcampaign -->
 
-
-
-
-
-
-
         <!-- CAMPAIGN -->
-        <!-- 
+        <!--
         <section id="campaign">
 
-
-            <style>
-                .holder {
-                    margin: 0 0 1rem 0;
-                    background-color: white;
-                }
-                .campaign {
-                    background-color: rgb(226, 226, 226);
-                }
-                .szervora {
-                    width: 430px;
-                }
-            </style>
 
 
             <div class="holder campaign">
@@ -422,9 +219,6 @@
                     <p>A szervóra ismeretének segítségével betekintést nyerhetünk pillanatnyi fizikai és energetikai állapotunkba. Például ha éjszaka mindig egy bizonyos időpontban ébredünk, érdemes utánanéznünk, hogy melyik szervhez kötődik az adott időszak, hiszen ezáltal felismerhetjük, hogy testünk melyik része igényel egy kicsit több odafigyelést, támogatást. A könyvből megtudhatjuk, mi történik a testben az egyes szervek aktív idejében, és hogy mit tehetünk a szervek támogatásáért gyógynövények, ételek, viselkedésünk megváltoztatása és egyszerű mindennapi praktikák segítségével. Ezzel hozzájárulhatunk egészségünk megőrzéséhez, illetve a betegségekből való gyorsabb felépüléshez.</p>
                 </div>
             </div>
-
-
-
 
             <div class="holder campaign">
                 <div class="text">
@@ -445,133 +239,30 @@
 
 
 
-        <style>
-            .rotate {
-                position: relative;
-                left: 10px;
-                top: -10px;
-                color: gray;
-                font-size: 3rem;
-                margin: -200px 0 0 0;
-                /* Legacy vendor prefixes that you probably don't need... */
-            }
-            
-            .column {
-                display: flex;
-                flex-direction: row;
-                flex-wrap: wrap;
-                justify-content: center;
-                align-items: stretch;
-                align-content: stretch;
-                padding: 6vh 0 2vh 0;
-                background-color: white;
-            }
-            
-            .col {
-                background: none;
-                box-shadow: none;
-                width: 45%;
-                min-width: 300px;
-                margin: 10px;
-                padding: 0 6vw 6vh 2vw;
-            }
-            
-            .ptitle {
-                min-height: min-content;
-                max-height: min-content;
-            }
-        </style>
-
-
-
         <section id="prices" class="column">
 
-<style>
-.card {
-  width: 25vw;
-  min-width: 300px;
-  padding: 2rem;
-  box-shadow: rgba(102, 102, 108, 0.1) 0px 7px 29px 0px;
-  background: white url('../pl2.svg') no-repeat right;
-  border-radius: 12px;
-  transition: all .5s;
-}
-
-.card:hover {
-  box-shadow: rgba(102, 102, 108, 0.3) 0px 7px 29px 0px;
-  background: white url('../pl2.svg') no-repeat right;
-}
-
-
-.tickets {
-  padding-bottom: 6rem;
-}
-
-.tickets .card {
-  box-shadow: rgba(102, 102, 108, 0) 0px 7px 29px 0px;
-  background: none;
-}
-
-.card h4 {
-  padding: .5rem;
-  margin: 0;
-  font-size: 1.65rem;
-}
-
-.card p {
-  padding: 0 .5rem;
-  margin: 0;
-  font-size: 1rem;
-}
-
-.card .price {
-  font-size: 1.4rem;
-  font-weight: 700;
-
-}
-
-._text {
-    /* width: 90%;0 */
-    width: 75vw;
-    min-width: 300px;
-}
-
-.morespace {
-    margin: 0 0 3rem 0;
-}
-
-.morespace2 {
-    margin: 3rem 0 0 0;
-}
-
-</style>
             <!-- <h3 class="sectiontitle">Árak</h3> -->
 
-
         <h3 class="sectiontitle _text morespace">Árak</h3>
-
 
 <!-- <div class="col text card price ptitle">
     <h3 class="sectiontitle">Árak</h3>
 </div> -->
 
-
-
 <div class="col text card price">
     <h4>Shiatsu kezelés</h4>
-    <strong class="price">12 000 HUF</strong>
+    <strong class="price">15 000 HUF</strong>
 </div>
 
 <div class="col text card season">
     <h4>3 alkalmas bérlet</h4>
-    <strong class="price">34 000 HUF</strong>
+    <strong class="price">42 000 HUF</strong>
 </div>
 
 <div class="col text card season">
     <h4>6 alkalmas bérlet</h4>
-    <strong class="price">68 000 Ft</strong>
+    <strong class="price">81 000 Ft</strong>
 </div>
-
 
 <div class="_text morespace2 morespace">
     <p>
@@ -582,8 +273,6 @@
 </div>
 
 </section>
-
-
 
         <footer>
 
@@ -609,17 +298,11 @@
 
     </main>
 
-
-
-
-
 <!-- Messenger Chatmodul Code -->
 <div id="fb-root"></div>
 <!-- Your Chatmodul code -->
 <div id="fb-customer-chat" class="fb-customerchat"></div>
 <!-- / Messenger Chatmodul Code -->
-
-
 
 <script>
 // MENU
@@ -636,20 +319,15 @@ function handleMenuClick(event) {
 }
 // MENU
 
-document.querySelectorAll('.nav__item a[href^="#"]').forEach(trigger => {
-    trigger.onclick = function(e) {
+document.querySelectorAll('#menu a[href^="#"]').forEach(trigger => {
+    trigger.addEventListener('click', function(e) {
+        const hash = this.getAttribute('href');
+        const target = document.querySelector(hash);
+        if (!target) return;
         e.preventDefault();
-        let hash = this.getAttribute('href');
-        let target = document.querySelector(hash);
-        let headerOffset = 100;
-        let elementPosition = target.offsetTop;
-        let offsetPosition = elementPosition - headerOffset;
-
-        window.scrollTo({
-            top: offsetPosition,
-            behavior: "smooth"
-        });
-    };
+        closeIcon.checked = false;
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
 });
 
 // facebook messenger stuff
@@ -674,14 +352,6 @@ window.fbAsyncInit = function() {
 
 </script>
 <script src='https://cdnjs.cloudflare.com/ajax/libs/zenscroll/4.0.2/zenscroll-min.js'></script>
-
-
-
-
-
-
-
-
 
 </body>
 </html>
