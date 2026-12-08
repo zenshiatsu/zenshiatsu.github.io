@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <clipPath id="circle-clip">
+      <circle cx="100" cy="100" r="92" />
+    </clipPath>
+    <style>
+      .bg {
+        fill: #1a1a1a;
+      }
+      .wave {
+        fill: none;
+        stroke: #ffffff;
+        stroke-width: 2.2;
+        stroke-linecap: round;
+      }
+      .w1 { animation: drift1 4s ease-in-out infinite alternate; }
+      .w2 { animation: drift2 4.8s ease-in-out infinite alternate; }
+      .w3 { animation: drift3 5.5s ease-in-out infinite alternate; }
+      .w4 { animation: drift4 4.4s ease-in-out infinite alternate; }
+      .w5 { animation: drift5 6s ease-in-out infinite alternate; }
+
+      @keyframes drift1 {
+        0%   { transform: translate(0px, 0px); }
+        100% { transform: translate(-20px, 7px); }
+      }
+      @keyframes drift2 {
+        0%   { transform: translate(0px, 0px); }
+        100% { transform: translate(20px, -6px); }
+      }
+      @keyframes drift3 {
+        0%   { transform: translate(0px, 0px); }
+        100% { transform: translate(-18px, -7px); }
+      }
+      @keyframes drift4 {
+        0%   { transform: translate(0px, 0px); }
+        100% { transform: translate(18px, 6px); }
+      }
+      @keyframes drift5 {
+        0%   { transform: translate(0px, 0px); }
+        100% { transform: translate(-16px, 5px); }
+      }
+    </style>
+  </defs>
+
+  <circle class="bg" cx="100" cy="100" r="92" />
+
+  <g clip-path="url(#circle-clip)">
+    <path class="wave w1" d="M -20,100 C 30,114 95,114 135,102 C 165,93 190,93 220,97" />
+    <path class="wave w2" d="M -20,118 C 25,106 85,104 135,112 C 170,118 195,123 220,120" />
+    <path class="wave w3" d="M -20,116 C 35,114 65,134 115,134 C 155,134 185,122 220,114" />
+    <path class="wave w4" d="M -20,140 C 30,144 75,142 115,132 C 155,122 185,126 220,128" />
+    <path class="wave w5" d="M -20,148 C 40,157 140,157 220,148" />
+  </g>
+</svg>

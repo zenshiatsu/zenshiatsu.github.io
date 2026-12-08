@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="Animált hullám logó">
+  <defs>
+    <clipPath id="circle-clip">
+      <circle cx="200" cy="200" r="170" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .bg-circle {
+      fill: #121212;
+    }
+
+    .wave {
+      fill: none;
+      stroke: #ffffff;
+      stroke-width: 4.5;
+      stroke-linecap: round;
+      d: path("M 10,248 C 130,244 270,252 390,248");
+    }
+
+    /* Dinamikus, enyhén túllendülő görbe és egymás után induló kaszkád-ritmus */
+    .wave-3 { animation: wave3-undulate 13s cubic-bezier(0.34, 1.22, 0.64, 1) infinite; }
+    .wave-2 { animation: wave2-undulate 13s cubic-bezier(0.34, 1.22, 0.64, 1) infinite; }
+    .wave-4 { animation: wave4-undulate 13s cubic-bezier(0.34, 1.22, 0.64, 1) infinite; }
+    .wave-1 { animation: wave1-undulate 13s cubic-bezier(0.34, 1.22, 0.64, 1) infinite; }
+    .wave-5 { animation: wave5-undulate 13s cubic-bezier(0.34, 1.22, 0.64, 1) infinite; }
+
+    /* 1. Fő hullám (wave-3): azonnal megindul, ő adja a kezdő impulzust */
+    @keyframes wave3-undulate {
+      0%, 2% {
+        d: path("M 10,248 C 130,244 270,252 390,248");
+      }
+      26% {
+        d: path("M 10,246 C 135,222 220,286 390,250");
+      }
+      48% {
+        d: path("M 10,250 C 155,232 240,276 390,254");
+      }
+      66% {
+        d: path("M 10,246 C 135,222 220,286 390,250");
+      }
+      84%, 100% {
+        d: path("M 10,248 C 130,244 270,252 390,248");
+      }
+    }
+
+    /* 2. Felső-középső hullám (wave-2): röviddel utána válik le felfelé */
+    @keyframes wave2-undulate {
+      0%, 7% {
+        d: path("M 10,248 C 130,244 270,252 390,248");
+      }
+      32% {
+        d: path("M 10,252 C 145,198 250,224 390,252");
+      }
+      53% {
+        d: path("M 10,246 C 165,208 270,234 390,244");
+      }
+      71% {
+        d: path("M 10,252 C 145,198 250,224 390,252");
+      }
+      88%, 100% {
+        d: path("M 10,248 C 130,244 270,252 390,248");
+      }
+    }
+
+    /* 3. Alsó-középső hullám (wave-4): ellenütemben indul lefelé */
+    @keyframes wave4-undulate {
+      0%, 13% {
+        d: path("M 10,248 C 130,244 270,252 390,248");
+      }
+      39% {
+        d: path("M 10,282 C 160,298 220,254 390,266");
+      }
+      58% {
+        d: path("M 10,276 C 175,288 240,262 390,272");
+      }
+      76% {
+        d: path("M 10,282 C 160,298 220,254 390,266");
+      }
+      92%, 100% {
+        d: path("M 10,248 C 130,244 270,252 390,248");
+      }
+    }
+
+    /* 4. Legfelső hullám (wave-1): a mozgás lendületéből csapódik ki magasra */
+    @keyframes wave1-undulate {
+      0%, 19% {
+        d: path("M 10,248 C 130,244 270,252 390,248");
+      }
+      46% {
+        d: path("M 10,218 C 145,268 245,188 390,210");
+      }
+      63% {
+        d: path("M 10,212 C 165,254 265,198 390,218");
+      }
+      80% {
+        d: path("M 10,218 C 145,268 245,188 390,210");
+      }
+      96%, 100% {
+        d: path("M 10,248 C 130,244 270,252 390,248");
+      }
+    }
+
+    /* 5. Legalsó hullám (wave-5): utolsóként bontakozik ki és zárja le a hullámot */
+    @keyframes wave5-undulate {
+      0%, 25% {
+        d: path("M 10,248 C 130,244 270,252 390,248");
+      }
+      52% {
+        d: path("M 10,288 C 145,314 255,312 390,290");
+      }
+      68% {
+        d: path("M 10,292 C 165,308 270,306 390,294");
+      }
+      84% {
+        d: path("M 10,288 C 145,314 255,312 390,290");
+      }
+      99%, 100% {
+        d: path("M 10,248 C 130,244 270,252 390,248");
+      }
+    }
+  </style>
+
+  <circle class="bg-circle" cx="200" cy="200" r="170" />
+
+  <g clip-path="url(#circle-clip)">
+    <path class="wave wave-1" d="M 10,248 C 130,244 270,252 390,248" />
+    <path class="wave wave-2" d="M 10,248 C 130,244 270,252 390,248" />
+    <path class="wave wave-3" d="M 10,248 C 130,244 270,252 390,248" />
+    <path class="wave wave-4" d="M 10,248 C 130,244 270,252 390,248" />
+    <path class="wave wave-5" d="M 10,248 C 130,244 270,252 390,248" />
+  </g>
+</svg>

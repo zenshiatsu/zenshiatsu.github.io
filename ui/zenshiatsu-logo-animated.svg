@@ -1,54 +1,124 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="Animált hullám logó">
   <defs>
     <clipPath id="circle-clip">
-      <circle cx="100" cy="100" r="92" />
+      <circle cx="200" cy="200" r="170" />
     </clipPath>
-    <style>
-      .bg {
-        fill: #1a1a1a;
-      }
-      .wave {
-        fill: none;
-        stroke: #ffffff;
-        stroke-width: 2.2;
-        stroke-linecap: round;
-      }
-      .w1 { animation: drift1 4s ease-in-out infinite alternate; }
-      .w2 { animation: drift2 4.8s ease-in-out infinite alternate; }
-      .w3 { animation: drift3 5.5s ease-in-out infinite alternate; }
-      .w4 { animation: drift4 4.4s ease-in-out infinite alternate; }
-      .w5 { animation: drift5 6s ease-in-out infinite alternate; }
-
-      @keyframes drift1 {
-        0%   { transform: translate(0px, 0px); }
-        100% { transform: translate(-20px, 7px); }
-      }
-      @keyframes drift2 {
-        0%   { transform: translate(0px, 0px); }
-        100% { transform: translate(20px, -6px); }
-      }
-      @keyframes drift3 {
-        0%   { transform: translate(0px, 0px); }
-        100% { transform: translate(-18px, -7px); }
-      }
-      @keyframes drift4 {
-        0%   { transform: translate(0px, 0px); }
-        100% { transform: translate(18px, 6px); }
-      }
-      @keyframes drift5 {
-        0%   { transform: translate(0px, 0px); }
-        100% { transform: translate(-16px, 5px); }
-      }
-    </style>
   </defs>
 
-  <circle class="bg" cx="100" cy="100" r="92" />
+  <style>
+    .bg-circle {
+      fill: #121212;
+    }
 
+    .wave {
+      fill: none;
+      stroke: #ffffff;
+      stroke-width: 4.5;
+      stroke-linecap: round;
+    }
+
+    /* Dinamikus ritmus, erősebb fáziseltolással */
+    .wave-1 {
+      d: path("M 10,204 C 145,254 245,162 390,186");
+      animation: wave1-high-dyn 5s cubic-bezier(0.42, 0, 0.58, 1) infinite alternate;
+      animation-delay: -0.4s;
+    }
+    .wave-2 {
+      d: path("M 10,242 C 145,174 250,264 390,236");
+      animation: wave2-high-dyn 6.2s cubic-bezier(0.42, 0, 0.58, 1) infinite alternate;
+      animation-delay: -2.2s;
+    }
+    .wave-3 {
+      d: path("M 10,236 C 140,192 220,304 390,244");
+      animation: wave3-high-dyn 4.6s cubic-bezier(0.42, 0, 0.58, 1) infinite alternate;
+      animation-delay: -3.6s;
+    }
+    .wave-4 {
+      d: path("M 10,288 C 155,326 225,232 390,262");
+      animation: wave4-high-dyn 6.6s cubic-bezier(0.42, 0, 0.58, 1) infinite alternate;
+      animation-delay: -1.3s;
+    }
+    .wave-5 {
+      d: path("M 10,294 C 135,342 255,264 390,308");
+      animation: wave5-high-dyn 7.4s cubic-bezier(0.42, 0, 0.58, 1) infinite alternate;
+      animation-delay: -4.5s;
+    }
+
+    /* 1. Legfelső vonal: mélyebb völgyek és magasabb ívek */
+    @keyframes wave1-high-dyn {
+      0% {
+        d: path("M 10,208 C 125,264 235,156 390,182");
+      }
+      50% {
+        d: path("M 10,184 C 165,248 275,164 390,208");
+      }
+      100% {
+        d: path("M 10,212 C 115,270 225,150 390,178");
+      }
+    }
+
+    /* 2. Felső-középső vonal: erőteljesebb ellenhullám */
+    @keyframes wave2-high-dyn {
+      0% {
+        d: path("M 10,246 C 125,170 235,268 390,242");
+      }
+      50% {
+        d: path("M 10,218 C 170,176 275,272 390,224");
+      }
+      100% {
+        d: path("M 10,250 C 115,164 225,274 390,248");
+      }
+    }
+
+    /* 3. Középső S-vonal: szélesebb függőleges amplitúdó */
+    @keyframes wave3-high-dyn {
+      0% {
+        d: path("M 10,232 C 125,186 205,312 390,238");
+      }
+      50% {
+        d: path("M 10,254 C 165,194 255,308 390,258");
+      }
+      100% {
+        d: path("M 10,228 C 115,180 195,318 390,234");
+      }
+    }
+
+    /* 4. Alsó-középső vonal: hangsúlyosabb fel-le ívelés */
+    @keyframes wave4-high-dyn {
+      0% {
+        d: path("M 10,294 C 140,332 205,226 390,256");
+      }
+      50% {
+        d: path("M 10,268 C 180,324 250,232 390,282");
+      }
+      100% {
+        d: path("M 10,298 C 130,338 195,220 390,252");
+      }
+    }
+
+    /* 5. Legalsó ív: mélyebb alátámasztó hullámzás */
+    @keyframes wave5-high-dyn {
+      0% {
+        d: path("M 10,290 C 120,346 240,260 390,306");
+      }
+      50% {
+        d: path("M 10,312 C 165,342 275,268 390,318");
+      }
+      100% {
+        d: path("M 10,288 C 110,350 230,256 390,302");
+      }
+    }
+  </style>
+
+  
+  <circle class="bg-circle" cx="200" cy="200" r="170" />
+
+  
   <g clip-path="url(#circle-clip)">
-    <path class="wave w1" d="M -20,100 C 30,114 95,114 135,102 C 165,93 190,93 220,97" />
-    <path class="wave w2" d="M -20,118 C 25,106 85,104 135,112 C 170,118 195,123 220,120" />
-    <path class="wave w3" d="M -20,116 C 35,114 65,134 115,134 C 155,134 185,122 220,114" />
-    <path class="wave w4" d="M -20,140 C 30,144 75,142 115,132 C 155,122 185,126 220,128" />
-    <path class="wave w5" d="M -20,148 C 40,157 140,157 220,148" />
+    <path class="wave wave-1" d="M 10,204 C 145,254 245,162 390,186" />
+    <path class="wave wave-2" d="M 10,242 C 145,174 250,264 390,236" />
+    <path class="wave wave-3" d="M 10,236 C 140,192 220,304 390,244" />
+    <path class="wave wave-4" d="M 10,288 C 155,326 225,232 390,262" />
+    <path class="wave wave-5" d="M 10,294 C 135,342 255,264 390,308" />
   </g>
 </svg>
