@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="hu">
     <head>
         <meta charset="UTF-8" />
         <meta http-equiv="X-UA-Compatible" content="IE=edge" />
@@ -7,6 +7,7 @@
         <title>ZenShiatsu.me / blog / elemek / nyár / tűz</title>
         <link rel="stylesheet" href="ui/css/hamburger_02.css" />
         <link rel="stylesheet" href="ui/css/main.css" />
+    <link rel="stylesheet" href="ui/css/blog.css" />
 
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -23,17 +24,7 @@
             <div id="menuToggle">
               <input id="closeIcon" type="checkbox" />
 
-              <style>
-                .circle {
-                  position: absolute;
-                    width: 60px;
-                    height: 60px;
-                    top: -18px;
-                    left: -14px;
-                    background: white;
-                    border-radius: 50%;
-                }
-              </style>
+
               <div class="circle"></div>
               <span></span>
               <span></span>
@@ -50,50 +41,10 @@
           </nav>
         </header>
 
-        <style>
-            body {
-                font-family: 'Roboto', sans-serif;
-            }
 
-            .background {
-              background: url('./content/elements/water.jpg') no-repeat;
-              /* background-color: #aababa; */
-              background-size: cover;
-              background-position: right 70%;
-              object-fit: cover;
-              height: 20%;
-              min-height: 60px;
-              padding: 0 0 0 0;
-            }
-
-            .background img {
-              width: 100%;
-              max-width: 3000px;
-              height: 20%;
-              min-height: 60px;
-              object-fit: cover;
-              background-color: none;
-              /* object-position: top left; */
-            }
-
-            .blog {
-              background-color: transparent;
-              height: 20vh;
-            }
-
-
-
-            .n {
-              opacity: 0.9;
-            } */
-            h1 {
-                color: white;
-                opacity: .5;
-            }
-            </style>
         <section class="background">
             <!-- <div id="circle"></div> -->
-            <!-- <img class="cover" src="./content/cover/DSC04144_.jpg" alt="" /> -->
+            <!-- <img class="cover" src="./content/cover/DSC04144_.jpg" alt="ZenShiatsu kezelés hangulatkép" /> -->
         </section>
 
 <section class="blog" id="home">
@@ -128,225 +79,11 @@
 </section>
 
 <!-- fluid typograophy -->
-<style>
-
-body {
-    font-size: 1rem;
-    line-height: 1.5;
-}
-
-/* Preventing Text Overflow */
-p,
-li,
-h1,
-h2,
-h3,
-h4 {
-    /* // Help prevent overflow of long words/names/URLs */
-    overflow-wrap: break-word;
-    /* // Optional, not supported for all languages */
-    /* -webkit-hyphens: auto;
-    -ms-hyphens: auto;
-    hyphens: auto; */
-    margin-top: 0;
-}
-
-:root {
-  --scale-2: 0.4rem;  /* 0.7rem ÷ 1.5 */
-  --scale-1: 0.85rem;  /* 1rem ÷ 1.5   */
-  --scale_0: 1rem;     /* body text    */
-  --scale_1: 1.5rem;   /* 1rem × 1.5   */
-  --scale_2: 2.25rem;  /* 1.5rem × 1.5 */
-  --scale_3: 2.55rem;  /* 1.5rem × 1.5 */
-}
-
-html { font-size: 100%; }     /* 1rem = 16px */
-
-@media screen and (max-width: 25em) {
-    html { font-size: 112.5%; } /* 1rem = 18px */
-}
-
-@media screen and (min-width: 35em) {
-    html { font-size: 122.5%; } /* 1rem = 18px */
-}
-
-/* :root {
-  --int: 1.5;
-  --scale0: 1rem;
-  --scale-1: calc(var(--scale0) / var(--int));
-  --scale-2: calc(var(--scale-1) / var(--int));
-  --scale1: calc(var(--scale0) * var(--int));
-  --scale2: calc(var(--scale1) * var(--int));
-} */
-
-</style>
-
-<style>
-
-.blogheader {
-    display: flex;
-	flex-direction: row;
-	flex-wrap: nowrap;
-	justify-content: flex-start;
-	align-items: center;
-	align-content: stretch;
-    padding: 2vmax;
-}
-
-#zenshiatsu_logo {
-    width: 14vh;
-    height: 14vh;
-    min-width: 60px;
-    min-height: 60px;
-    padding: 0 0 2vh 0;
-
-    float: left;
-    /* width: 100px;
-    height: 100px; */
-    /* background: #555; */
-}
-
-h1 {
-    display: inline;
-    position: relative;
-    top: 0px;
-    left: 10px;
-}
-/* .blog-page {
-  scroll-snap-type: y mandatory;
-}
-
-.part {
-  scroll-snap-align: start;
-} */
-
-.blog-page {
-    background-color: rgb(228, 228, 228);
-    min-height: 300px;
-
-    /* line-height: 160%; */
-}
-
-.blog-page .part {
-    margin: 1px 0 0 0;
-    background-color: rgb(244, 244, 244);
-    padding: 70px;
-}
-
-.part .body {
-    /* position: absolute; */
-    margin: 0px 0px 0px 40vw;
-    /* background-color: bisque; */
-}
-
-@media only screen and (max-width: 800px){
-    .part .body{
-        margin: 0;
-    }
-}
-
-.part .body p, .part .body ul {
-    max-width: 70ch;
-    font-size: var(--scale_0);
-    /* font-size: 22px; */
-}
-
-.part .body .headline {
-    /* font-size: 26px; */
-    max-width: 48ch;
-    font-size: var(--scale_1);
-}
-
-.part h3 {
-    font-size: var(--scale_2);
-    margin: 0;
-    /* font-size: 42px; */
-}
-
-.part h3 .sub {
-    /* background-color: aquamarine; */
-    line-height: 150%;
-    font-size: 20px;
-    clear: both;
-    display: block;
-}
-
-.part h2 {
-    font-size: var(--scale_3);
-    /* font-size: 42px; */
-}
-
-.source, .date {
-    font-size: var(--scale-1);
-}
-
-.source ul {
-    list-style: none;
-    line-height: 2rem;
-}
-
-.date {
-    display: block;
-}
-
-.part img {
-    width: 26vmax;
-    height: auto;
-    margin: -42vmin 0 0 3vmax;
-}
-
-@media only screen and (max-width: 800px){
-    .part img {
-        width: 26vmax;
-        height: auto;
-        margin: 0 0 0 3vmax;
-    }
-}
-
-</style>
 
 <!-- debug -->
-<style>
-
-/* h2, h3, h4, h5, h6, p{
-    background-color: aquamarine;
-    border: 1px solid;
-} */
-
-.breadcrumb-holder {
-    height: none;
-}
-
-</style>
 
 <div class="breadcrumb-holder">
-    <style>
 
-        /* .breadcrumb::before {
-            content: "";
-            clear: both;
-        } */
-
-        .breadcrumb {
-            display: block;
-            clear: both;
-            color: rgb(177, 176, 176);
-            /* position: absolute; */
-            left: 80px;
-            font-size: 14px;
-        }
-
-        .breadcrumb a {
-            color: gray;
-            text-decoration: none;
-        }
-
-        .breadcrumb span {
-            color: gray;
-            text-decoration: underline;
-        }
-
-    </style>
         <div class="breadcrumb">
             <a href="/">zenshiatsu.me</a> / <a href="blog.html">blog</a> / <span class="youarehere">TÉL – Nagy Yin</span>
         </div>
@@ -362,7 +99,7 @@ h1 {
             <p class="headline">A nyár, a Nagy Yang egy kifelé irányuló, örömteli, vad, tüzes energia, a tél ezzel szemben a Nagy Yin, egy mélyen befelé irányuló, kontempláló, csendes, mégis éppolyan erőteljes energia. A víz a legnőiesebb az öt elem közül, ezért nagyon yinnek számít. A taoista kozmológiában a nőiességet nem tekintik gyengének. Éppen ellenkezőleg, a víz a legerősebb elem, mivel képes megkerülni az útjába kerülő akadályokat anélkül, hogy elveszítené alapvető természetét. A víz idővel el tudja hordani a leghatalmasabb, legkeményebb hegyeket is.</p>
         </div>
 
-        <img src="./content/elements/element_water.svg" alt="" />
+        <img src="./content/elements/element_water.svg" alt="Víz elem szimbólum" />
 
     </article>
 
@@ -450,28 +187,17 @@ h1 {
 
 <aside>
 
-    <!-- <style>
-        /* scroll-snap-type: y mandatory */
-        @supports(display: table-cell) {
+    <!--
 
-        }
-    </style>
-    <style>
-        .columns {
-            column-gap: 3em;
-            column-width: 32ch;
-            column-rule: 1px solid black;
-        }
-    </style>
 
 </aside>
 
 <footer>
 
     <div class="icons">
-      <a href="https://www.facebook.com/NoraZenShiatsu" target="_blank"><img class="icon" src="ui/fb-w.svg" alt="" /></a>
-      <a href="https://www.instagram.com/zenshiatsu.nora" target="_blank"><img class="icon" src="ui/insta-w.svg" alt="" /></a>
-      <a href="http://m.me/NoraZenShiatsu" target="_blank"><img class="icon" src="ui/messenger-w.svg" alt="" /></a>
+      <a href="https://www.facebook.com/NoraZenShiatsu" target="_blank"><img class="icon" src="ui/fb-w.svg" alt="Facebook" /></a>
+      <a href="https://www.instagram.com/zenshiatsu.nora" target="_blank"><img class="icon" src="ui/insta-w.svg" alt="Instagram" /></a>
+      <a href="http://m.me/NoraZenShiatsu" target="_blank"><img class="icon" src="ui/messenger-w.svg" alt="Messenger" /></a>
     </div>
 
     <div class="address">

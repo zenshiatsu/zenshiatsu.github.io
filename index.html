@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="hu">
 
 <head>
     <meta charset="UTF-8" />
@@ -8,10 +8,6 @@
     <title>ZenShiatsu.me</title>
     <link rel="stylesheet" href="ui/css/hamburger_02.css" />
     <link rel="stylesheet" href="ui/css/main.css" />
-
-    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
-    <meta http-equiv="Pragma" content="no-cache" />
-    <meta http-equiv="Expires" content="0" />
 </head>
 
 <body>
@@ -42,7 +38,7 @@
 
         <section class="background">
             <!-- <div id="circle"></div> -->
-            <img class="cover pulse" src="./content/cover/DSC04144_.jpg" alt="" />
+            <img class="cover pulse" src="./content/cover/DSC04144_.jpg" alt="ZenShiatsu kezelés hangulatkép" />
         </section>
 
         <section class="welcome" id="home">
@@ -107,7 +103,7 @@
 
             <div class="holder">
                 <div class="picture">
-                    <img class="hvr-grow" src="content/hands.jpg" alt="" />
+                    <img class="hvr-grow" src="content/hands.jpg" alt="ZenShiatsu érintés – kezek" />
                 </div>
                 <div class="text">
                     <h2 class="sectiontitle">Shiatsu</h2>
@@ -127,7 +123,7 @@
 
             <div class="holder-reverse">
                 <div class="picture">
-                    <img class="hvr-grow" src="content/hara.jpg" alt="" />
+                    <img class="hvr-grow" src="content/hara.jpg" alt="ZenShiatsu hara diagnózis és kezelés" />
                 </div>
                 <div class="text">
                     <p>Shiatsuval javítható bármilyen általánosnak mondható „betegség”, stressz és szorongás okozta testi/szellemi/lelki probléma mint a fejfájások, alvászavarok, krónikus izomfájdalmak, ízületi problémák, merevségek, emésztési problémák,
@@ -144,7 +140,7 @@
 
             <div class="holder">
                 <div class="picture">
-                    <img src="content/back.jpg" alt="" />
+                    <img src="content/back.jpg" alt="ZenShiatsu hátkezelés" />
                 </div>
                 <div class="text">
                     <p>A shiatsu teljes testes kezelés, és minden alkalommal más, hiszen a te állapotod sem állandó. A shiatsu az élet állandó változásaihoz igyekszik alkalmazkodni és azt adni neked, amire az adott pillanatban épp szükséged van.</p>
@@ -181,7 +177,7 @@
 
     <div class="slider__item" id="slider1">
         <div class="picture">
-            <img src="../content/a_szervora_a_hagyomanyos_kinai_orvoslasban_b1.webp" alt="" />
+            <img src="../content/a_szervora_a_hagyomanyos_kinai_orvoslasban_b1.webp" alt="A szervóra a Hagyományos Kínai Orvoslásban könyvborító" />
         </div>
 
         <p>Szeretettel ajánlom egy fordításomat a Hagyományos Kínai Orvoslás egy érdekes területe, a szervóra iránt érdeklődőknek. A szervóra a Hagyományos Kínai Orvoslásban című könyvben, Lothar Ursinus, a HKO elismert szakértője bevezet minket testünk óraművének működésébe, és megmutatja, hogyan őrizhetjük meg és nyerhetjük vissza testünk természetes ritmusát.
@@ -195,7 +191,7 @@
             Részletekért keress bátran!</p>
             <div class="picture">
                 <a href="https://www.facebook.com/Shiatsu-az-egészségügyért-103806625225417" target="_blank">
-                    <img src="content/kampanykep.jpg" alt="" />
+                    <img src="content/kampanykep.jpg" alt="Shiatsu az Egészségügyért kampány" />
                 </a>
             </div>
     </div>
@@ -228,7 +224,7 @@
                 </div>
                 <div class="picture">
                     <a href="https://www.facebook.com/Shiatsu-az-egészségügyért-103806625225417" target="_blank">
-                        <img src="content/kampanykep.jpg" alt="" />
+                        <img src="content/kampanykep.jpg" alt="Shiatsu az Egészségügyért kampány" />
                     </a>
                 </div>
             </div>
@@ -277,9 +273,9 @@
         <footer>
 
             <div class="icons">
-                <a href="https://www.facebook.com/NoraZenShiatsu" target="_blank"><img class="icon" src="ui/fb-w.svg" alt="" /></a>
-                <a href="https://www.instagram.com/zenshiatsu.nora" target="_blank"><img class="icon" src="ui/insta-w.svg" alt="" /></a>
-                <a href="http://m.me/NoraZenShiatsu" target="_blank"><img class="icon" src="ui/messenger-w.svg" alt="" /></a>
+                <a href="https://www.facebook.com/NoraZenShiatsu" target="_blank"><img class="icon" src="ui/fb-w.svg" alt="Facebook" /></a>
+                <a href="https://www.instagram.com/zenshiatsu.nora" target="_blank"><img class="icon" src="ui/insta-w.svg" alt="Instagram" /></a>
+                <a href="http://m.me/NoraZenShiatsu" target="_blank"><img class="icon" src="ui/messenger-w.svg" alt="Messenger" /></a>
             </div>
 
             <div class="address">
@@ -298,59 +294,11 @@
 
     </main>
 
-<!-- Messenger Chatmodul Code -->
-<div id="fb-root"></div>
-<!-- Your Chatmodul code -->
-<div id="fb-customer-chat" class="fb-customerchat"></div>
-<!-- / Messenger Chatmodul Code -->
+<a class="messenger-fab" href="https://www.facebook.com/messages/t/NoraZenShiatsu" target="_blank" rel="noopener noreferrer" aria-label="Üzenet küldése Messengeren">
+    <img src="ui/messenger-w.svg" alt="Messenger" />
+</a>
 
-<script>
-// MENU
-// close menu if menu iten is clicked
-var menu = document.getElementById('menu');
-var closeIcon = document.getElementById("closeIcon");
-
-menu.addEventListener('click', handleMenuClick);
-
-function handleMenuClick(event) {
-    if (event.target instanceof HTMLAnchorElement) {
-        closeIcon.checked = false;
-    }
-}
-// MENU
-
-document.querySelectorAll('#menu a[href^="#"]').forEach(trigger => {
-    trigger.addEventListener('click', function(e) {
-        const hash = this.getAttribute('href');
-        const target = document.querySelector(hash);
-        if (!target) return;
-        e.preventDefault();
-        closeIcon.checked = false;
-        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    });
-});
-
-// facebook messenger stuff
-var chatbox = document.getElementById('fb-customer-chat');
-chatbox.setAttribute("page_id", "108377287260909");
-chatbox.setAttribute("attribution", "biz_inbox");
-window.fbAsyncInit = function() {
-    FB.init({
-        xfbml: true,
-        version: 'v11.0'
-    });
-};
-(function(d, s, id) {
-    var js, fjs = d.getElementsByTagName(s)[0];
-    if (d.getElementById(id)) return;
-    js = d.createElement(s);
-    js.id = id;
-    js.src = 'https://connect.facebook.net/hu_HU/sdk/xfbml.customerchat.js';
-    fjs.parentNode.insertBefore(js, fjs);
-}(document, 'script', 'facebook-jssdk'));
-// facebook messenger stuff
-
-</script>
+<script src="ui/js/menu.js"></script>
 <script src='https://cdnjs.cloudflare.com/ajax/libs/zenscroll/4.0.2/zenscroll-min.js'></script>
 
 </body>

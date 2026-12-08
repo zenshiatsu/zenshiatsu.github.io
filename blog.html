@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="hu">
 
 <head>
     <meta charset="UTF-8" />
@@ -8,78 +8,14 @@
     <title>ZenShiatsu.me / blog</title>
     <link rel="stylesheet" href="ui/css/hamburger_02.css" />
     <link rel="stylesheet" href="ui/css/main.css" />
+    <link rel="stylesheet" href="ui/css/blog.css" />
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;1,100&display=swap" rel="stylesheet">
 
     <!-- fluid typograophy -->
-    <style>
-        body {
-            font-size: 1rem;
-            line-height: 1.5;
-        }
-        /* Preventing Text Overflow */
 
-        p,
-        li,
-        h1,
-        h2,
-        h3,
-        h4 {
-            /* // Help prevent overflow of long words/names/URLs */
-            overflow-wrap: break-word;
-            /* // Optional, not supported for all languages */
-            -webkit-hyphens: auto;
-            -ms-hyphens: auto;
-            hyphens: auto;
-            margin-top: 0;
-        }
-
-         :root {
-            --scale-3: 0.2rem;
-            /* 0.7rem ÷ 1.5 */
-            --scale-2: 0.4rem;
-            /* 0.7rem ÷ 1.5 */
-            --scale-1: 0.85rem;
-            /* 1rem ÷ 1.5   */
-            --scale_0: 1rem;
-            /* body text    */
-            --scale_1: 1.5rem;
-            /* 1rem × 1.5   */
-            --scale_2: 2.25rem;
-            /* 1.5rem × 1.5 */
-            --scale_3: 2.55rem;
-            /* 1.5rem × 1.5 */
-        }
-
-        html {
-            font-size: 100%;
-        }
-        /* 1rem = 16px */
-
-        @media screen and (max-width: 25em) {
-            html {
-                font-size: 112.5%;
-            }
-            /* 1rem = 18px */
-        }
-
-        @media screen and (min-width: 35em) {
-            html {
-                font-size: 122.5%;
-            }
-            /* 1rem = 18px */
-        }
-        /* :root {
-      --int: 1.5;
-      --scale0: 1rem;
-      --scale-1: calc(var(--scale0) / var(--int));
-      --scale-2: calc(var(--scale-1) / var(--int));
-      --scale1: calc(var(--scale0) * var(--int));
-      --scale2: calc(var(--scale1) * var(--int));
-    } */
-    </style>
 
 </head>
 
@@ -93,17 +29,7 @@
                 <div id="menuToggle">
                     <input id="closeIcon" type="checkbox" />
 
-                    <style>
-                        .circle {
-                            position: absolute;
-                            width: 60px;
-                            height: 60px;
-                            top: -18px;
-                            left: -14px;
-                            background: white;
-                            border-radius: 50%;
-                        }
-                    </style>
+
                     <div class="circle"></div>
                     <span></span>
                     <span></span>
@@ -121,50 +47,11 @@
             </nav>
         </header>
 
-        <style>
-            body {
-                font-family: 'Roboto', sans-serif;
-            }
 
-            .background {
-                background: url('./content/cover/blog_zenshiatsu_banner.png') no-repeat;
-                background-size: cover;
-                background-position: right 70%;
-                object-fit: cover;
-                height: 50%;
-                padding: 0 0 0 0;
-            }
-
-            .background img {
-                width: 100%;
-                max-width: 3000px;
-                height: 50%;
-                object-fit: cover;
-                background-color: none;
-                /* object-position: top left; */
-            }
-
-            .blog {
-                background-color: transparent;
-                height: 50vh;
-            }
-            /* #zenshiatsu_logo, .n {
-    opacity: 0.8;
-}
-
-.n {
-    opacity: 0.9;
-} */
-
-            h1 {
-                color: white;
-                opacity: .5;
-            }
-        </style>
 
         <section class="background">
             <!-- <div id="circle"></div> -->
-            <!-- <img class="cover" src="./content/cover/DSC04144_.jpg" alt="" /> -->
+            <!-- <img class="cover" src="./content/cover/DSC04144_.jpg" alt="ZenShiatsu kezelés hangulatkép" /> -->
         </section>
 
         <section class="blog" id="home">
@@ -202,25 +89,7 @@
             </article>
         </section>
 
-        <!-- <style>
-
-    #arcticle-list {
-        display: grid;
-        grid-gap: 10px;
-		grid-template-columns: repeat(auto-fill, minmax(900px, 1fr) ) ;
-		background-color: #fff;
-		color: #444;
-    }
-
-    #arcticle-list div {
-		background-color: #444;
-		color: #fff;
-		border-radius: 5px;
-		padding: 20px;
-		font-size: 150%;
-	}
-
-</style> -->
+        <!--  -->
         <!-- <section id="article-list">
 
     <div>
@@ -237,192 +106,9 @@
 
 </section> -->
 
-        <style>
-            .wrapper {
-                padding: 3rem;
-                display: grid;
-                grid-gap: 3rem;
-                /* grid-template-columns: repeat(auto-fill, minmax(300px, 1fr) ) ; */
-                grid-template-columns: auto 100px 1fr 2fr;
-                grid-template-rows: 50px 5em min-content auto;
-                /* grid-template-columns: minmax(300px, 400px) ; */
-                background-color: rgb(244, 244, 244);
-                /* color: #444; */
-            }
 
-            .box {
-                /* background-color: rgb(215, 215, 215); */
-                /* max-width: 350px; */
-                color: #fff;
-                text-transform: uppercase;
-                font-family: "Roboto", sans-serif;
-                font-size: 1rem;
-                overflow: hidden;
-                /* border-radius: 50px; */
-                /* padding: 1rem; */
-                /* font-size: 150%; */
-                /* border: 1px solid rgba(0, 0, 0, 0.05); */
-                -webkit-box-shadow: 0px 7px 30px 0px rgba(50, 50, 50, 0.32);
-                -moz-box-shadow: 0px 7px 30px 0px rgba(50, 50, 50, 0.32);
-                box-shadow: 0px 7px 30px 0px rgba(50, 50, 50, 0.32);
-                min-height: 300px;
-                min-width: 300px;
-            }
 
-            .box h3,
-            .box span,
-            .box h3 span {
-                padding: 0;
-                /* background-color: #444; */
-            }
 
-            .box h3 {
-                font-size: 1.2rem;
-            }
-
-            .box span {
-                font-size: .8rem;
-            }
-            /* .box img {
-        width: 100%;
-        height: 100%;
-        position: relative;
-        left: -122px;
-    } */
-
-            .fire {
-                background: rgb(233, 233, 233) url('./content/elements/element_fire.svg') no-repeat;
-                background-position: -40px 50%;
-                /* background-size: 12rem; */
-                /* background-size: 50% auto, auto; */
-                /* background-origin: border-box; */
-            }
-            /* .fire img {
-        width: 100%;
-        height: auto;
-        background-color: #1a1a1a;
-    } */
-            /* .box h4 {
-
-    } */
-
-            .box span {
-                width: 50%;
-                /* margin: 0 0 0 50%; */
-                /* padding: 0 0 0 50%x; */
-                /* background-color: #1a1a1a; */
-            }
-
-            .box {
-                display: flex;
-                flex-direction: row;
-                flex-wrap: nowrap;
-                justify-content: flex-start;
-                align-items: stretch;
-                align-content: stretch;
-            }
-        </style>
-
-        <style>
-            .list {
-                /* background-color: rgb(222, 225, 225); */
-                background-color: white;
-                min-height: 50vh;
-                /* grid-template-columns: repeat(4, 1fr); */
-                padding: 5vmin;
-                display: grid;
-                grid-gap: 90px;
-                /* grid-template-columns: repeat(3, minmax(300px, 1fr) ) ; */
-                grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            }
-
-            @media only screen and (min-width: 992px) {
-                .list {
-                    grid-template-columns: repeat(3, 1fr);
-                }
-            }
-
-            .item {
-                background-color: white;
-                /* width: 300px;
-            height: 500px; */
-                /* min-width: 300px; */
-                /* margin: 40px 40px 0 40px; */
-            }
-
-            .list .item {
-                display: grid;
-                /* grid-template-columns: repeat(3, 1fr);
-    grid-auto-rows: auto;
-    grid-gap: 1rem; */
-            }
-
-            .item {
-                /* border: 2px solid #e7e7e7; */
-                border-radius: 12px;
-                padding: .5rem;
-                overflow: hidden;
-                box-shadow: 0 1px 2px rgba(0, 0, 0, 0.07), 0 2px 4px rgba(0, 0, 0, 0.07), 0 4px 8px rgba(0, 0, 0, 0.05), 0 8px 16px rgba(0, 0, 0, 0.04), 0 16px 32px rgba(0, 0, 0, 0.03), 0 32px 64px rgba(0, 0, 0, 0.02);
-                min-height: 40vmin;
-            }
-
-            .list .item div img {
-                width: 70%;
-            }
-
-            .list .item img {
-                width: 70%;
-                margin: -7vmin;
-                transition: 0.2s ease;
-            }
-
-            .list .item:hover>img {
-                /* width: 70%;
-    margin: -7vmin; */
-                opacity: .9;
-            }
-
-            .list .item h3 {
-                font-size: var(--scale_0);
-                margin: 2px 0 4px 0;
-            }
-
-            .list .item p {
-                font-size: var(--scale-1);
-                margin: 0;
-                /* margin: 2px 0 4px 0; */
-            }
-            /* fancy Button */
-
-            .list .item .text a {
-                display: inline-block;
-                width: 100%;
-                font-size: 16px;
-                text-align: center;
-                color: rgb(72, 72, 72);
-                padding: 0.3rem 3rem 0.3rem 3rem;
-                border-radius: 25px;
-                background-color: rgb(230, 230, 230);
-                margin: 0.5rem 0 0 0;
-                text-decoration: none;
-                transition: background-color 0.2s ease;
-                /* box-shadow: 2px 2px 12px 2px rgba(0,0,0,.08); */
-            }
-
-            .list .item .text a:hover {
-                color: white;
-                background-color: rgb(90, 90, 90);
-            }
-
-            .list .item .text a:focus {
-                color: white;
-                background-color: rgb(90, 90, 90);
-            }
-
-            .soon {
-                opacity: .3;
-            }
-        </style>
         <section class="list">
 
             <div class="item">
@@ -435,7 +121,6 @@
                     </a>
                 </div>
             </div>
-
 
             <div class="item">
                 <img src="./content/elements/element_water.svg" alt="elemek - tél - víz">
@@ -523,9 +208,9 @@
         <footer>
 
             <div class="icons">
-                <a href="https://www.facebook.com/NoraZenShiatsu" target="_blank"><img class="icon" src="ui/fb-w.svg" alt="" /></a>
-                <a href="https://www.instagram.com/zenshiatsu.nora" target="_blank"><img class="icon" src="ui/insta-w.svg" alt="" /></a>
-                <a href="http://m.me/NoraZenShiatsu" target="_blank"><img class="icon" src="ui/messenger-w.svg" alt="" /></a>
+                <a href="https://www.facebook.com/NoraZenShiatsu" target="_blank"><img class="icon" src="ui/fb-w.svg" alt="Facebook" /></a>
+                <a href="https://www.instagram.com/zenshiatsu.nora" target="_blank"><img class="icon" src="ui/insta-w.svg" alt="Instagram" /></a>
+                <a href="http://m.me/NoraZenShiatsu" target="_blank"><img class="icon" src="ui/messenger-w.svg" alt="Messenger" /></a>
             </div>
 
             <div class="address">
